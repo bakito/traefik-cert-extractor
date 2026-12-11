@@ -1,6 +1,6 @@
 module github.com/bakito/traefik-cert-extractor
 
-go 1.27.2
+go 1.27.5
 
 require (
 	github.com/dyson/certman v0.3.0
