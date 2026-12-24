@@ -17,7 +17,7 @@ TB_SEMVER ?= $(TB_LOCALBIN)/semver
 # renovate: packageName=github.com/golangci/golangci-lint/v2
 TB_GOLANGCI_LINT_VERSION ?= v2.16.0
 # renovate: packageName=github.com/goreleaser/goreleaser/v2
-TB_GORELEASER_VERSION ?= v2.20.5
+TB_GORELEASER_VERSION ?= v2.20.6
 # renovate: packageName=github.com/bakito/semver
 TB_SEMVER_VERSION ?= v1.1.13
 
